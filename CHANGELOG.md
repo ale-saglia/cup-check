@@ -1,5 +1,7 @@
 # Changelog
 
+## Unreleased
+
 ## 0.5.2 - 2026-12-22
 
 - Aggiorna PapaParse a 5.7.1 per correggere problemi di sicurezza nell'importazione e nell'esportazione CSV.
