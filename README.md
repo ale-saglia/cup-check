@@ -29,7 +29,7 @@ The project is designed for zero operational cost, browser-side processing, audi
 
 ## Stato
 
-**Versione corrente: 0.5.0** — web app statica (TypeScript + Svelte 5), package Python `cup-check` su PyPI, tool di estrazione CUP da PDF e da fatture XML FatturaPA, import multi-file, accessibilità WCAG AA, batch >100k con Web Worker, i18n italiano/inglese.
+**Versione corrente: 0.5.2** — web app statica (TypeScript + Svelte 5), package Python `cup-check` su PyPI, tool di estrazione CUP da PDF e da fatture XML FatturaPA, import multi-file, accessibilità WCAG AA, batch >100k con Web Worker, i18n italiano/inglese.
 
 Il dataset OpenCUP statico è uno snapshot mensile; il numero di CUP indicizzati è riportato nel `dataset-manifest.json` della release corrente.
 

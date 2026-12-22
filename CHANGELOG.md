@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.2 - 2026-12-22
+
+- Aggiorna PapaParse a 5.7.1 per correggere problemi di sicurezza nell'importazione e nell'esportazione CSV.
+- Aggiorna PDF.js e mantiene l'estrazione PDF su Chromium 109 usando la build legacy. Libera le risorse PDF anche se l'estrazione del testo o l'OCR falliscono.
+- Aggiorna le dipendenze web, Python di sviluppo e GitHub Actions. La CI esegue `make release-check` su ogni PR, con acceptance su Chromium moderno e Chromium 109.
+- Rende più robusto il download del dump OpenCUP con la ricerca del link dalla fonte e tentativi automatici in caso di errori o stalli.
+
 ## 0.5.1 - 2026-05-21
 
 - Allinea la web app alla libreria Python sugli avvisi di normalizzazione: anche il frontend segnala `N3` per whitespace interni, mantenendo la parità sui fixture condivisi.

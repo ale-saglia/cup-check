@@ -9,6 +9,7 @@
 | `0.4.0` | Estrazione CUP da PDF | Tool web per fatture PDF: router strumenti, estrazione testo con pdf.js, OCR locale italiano con Tesseract.js, correzione manuale, export file/CUP e passaggio al verificatore | nessuna |
 | `0.4.1` | Consolidamento sicurezza e robustezza | Fix XSS (DOM programmatico in pdf-extract-view), race condition OCR worker, blocco coda drainQueue, timeout per-chunk dataset, registry hash per trasferimento CSV, debounce render OCR, fix accessibilità e mobile | nessuna |
 | `0.5.0` | UX & a11y | WCAG AA piena, drag-drop multi-file, batch >100k con Web Worker, i18n base | nessuna |
+| `0.5.2` | Manutenzione | Aggiornamento di sicurezza PapaParse, compatibilità PDF con Chromium 109 e controllo completo in CI | nessuna |
 | `0.6.0` | Coerenza atto | Tool web: cross-check CUP con dati atto; dataset dettagli chunked (stato, natura, P.IVA/CF, importi, descrizione); download dei soli chunk necessari; esiti cautelativi per possibili inversioni | nessuna |
 | `0.7.0` | CLI Python | `cup-check` come comando invocabile; input da file, stdin e argomento singolo; output tabellare, CSV e JSON; exit code semantico; supera ADR 0004 | nessuna |
 | `0.8.0` | Astrazione verifica remota | interfaccia `RemoteVerificationProvider`, `MockRemoteProvider`, esiti cautelativi verifica remota, ADR boundary BYOK | nessuna |
