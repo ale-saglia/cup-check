@@ -46,6 +46,12 @@ make web-preview-dataset
 
 Vedi [Technical Spec](technical-spec.md#comandi) per la descrizione dettagliata di ciascun comando.
 
+Ogni PR, inclusi gli aggiornamenti Dependabot, deve superare il job CI
+`Web lint, test, build`, che esegue `make release-check` su Ubuntu x86_64: lint,
+type-check, coverage, build, audit runtime, test Python, acceptance con
+Chromium moderno e Chromium 109 e Lighthouse. Verifica il risultato sul commit
+corrente della PR prima del merge; i check di esecuzioni precedenti non bastano.
+
 ## Release
 
 La checklist operativa per release software, package Python, web app statica e

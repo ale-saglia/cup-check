@@ -7,6 +7,7 @@ Istruzioni operative per agenti di coding su questo repo.
 - Nel validatore formale non introdurre esiti di verifica esistenza: gli unici outcome ammessi sono `INVALIDO_FORMATO` e `FORMATO_VALIDO_DA_VERIFICARE`. Il lookup OpenCUP resta separato.
 - Tenere il web package statico e deployabile su GitHub Pages.
 - Preferire modifiche piccole, testate e coerenti con la roadmap.
+- Prima di considerare pronta una PR, incluse quelle di aggiornamento dipendenze, verificare che passi `make release-check` sul commit corrente; i soli check parziali non bastano.
 - Non aggiungere servizi server-side al web package: il lookup usa asset statici e dataset pubblici. Il Cloudflare Worker per la verifica remota opzionale è un micro-backend separato (fuori da `packages/web`); la web app non gestisce né conserva credenziali MEF.
 
 ## Eseguire i test Python
