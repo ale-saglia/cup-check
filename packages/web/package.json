@@ -19,7 +19,7 @@
   "dependencies": {
     "@tesseract.js-data/eng": "^1.0.0",
     "@tesseract.js-data/ita": "^1.0.0",
-    "papaparse": "^5.5.4",
+    "papaparse": "^5.7.1",
     "pdfjs-dist": "^6.2.108",
     "read-excel-file": "^9.2.0",
     "sql.js": "^1.14.1",
